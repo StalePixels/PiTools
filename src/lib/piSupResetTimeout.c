@@ -19,7 +19,7 @@ bool piSupResetTimeout(uint16_t frames) {
     goto drain;
 
     get_again:
-    uartSendChr('3');
+    uartSendChr(3);
 
     drain:
     if(frames < DRAIN_FRAMES) return false;

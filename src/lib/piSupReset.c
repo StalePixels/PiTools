@@ -20,7 +20,7 @@ void piSupReset(bool verbose) {
     goto drain;
 
     get_again:
-    uartSendChr('3');         // send a Control D - to reset the supervisor
+    uartSendChr(3);           // send a Control C - to reset the supervisor
 
     drain:
     if(!uartDrain()) {
