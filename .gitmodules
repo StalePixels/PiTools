@@ -1,0 +1,3 @@
+[submodule "lib/gitinit2gameshit"]
+	path = lib/gitinit2gameshit
+	url = https://github.com/StalePixels/gitinit2gameshit.git

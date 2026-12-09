@@ -17,7 +17,7 @@
 #include "version.h"
 #include "help.h"
 #include "uart.h"
-#include "zxn.h"
+#include "zxn/zxn.h"
 #include "piSupReset.h"
 #include "piUartSwitch.h"
 #include "uartSendCmd.h"

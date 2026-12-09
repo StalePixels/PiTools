@@ -9,7 +9,7 @@
 
 #include "uartDrain.h"
 #include "uart.h"
-#include "zxn.h"
+#include "zxn/zxn.h"
 
 
 bool uartDrain(void) {

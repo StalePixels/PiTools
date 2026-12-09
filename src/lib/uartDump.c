@@ -9,7 +9,7 @@
 
 #include "uartDump.h"
 #include "uart.h"
-#include "zxn.h"
+#include "zxn/zxn.h"
 
 
 bool uartDump() {

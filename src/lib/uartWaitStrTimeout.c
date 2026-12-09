@@ -8,7 +8,7 @@
 
 #include "uartWaitStrTimeout.h"
 #include "uart.h"
-#include "zxn.h"
+#include "zxn/zxn.h"
 
 bool uartWaitStrTimeout(const char* str, uint16_t frames) {
     uint16_t str_char = 0;

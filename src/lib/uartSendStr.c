@@ -9,7 +9,7 @@
 
 #include "uart.h"
 #include "uartSendStr.h"
-#include "zxn.h"
+#include "zxn/zxn.h"
 
 uint16_t uart_idx;
 

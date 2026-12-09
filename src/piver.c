@@ -18,7 +18,7 @@
 #include "version.h"
 #include "help.h"
 #include "uart.h"
-#include "zxn.h"
+#include "zxn/zxn.h"
 #include "piSupReset.h"
 #include "piUartSwitch.h"
 #include "uartSendChr.h"
@@ -134,12 +134,12 @@ int main(int argc, char **argv)
         exit(13);
     }
 
-    if(memdump == true && (_SYSVAR_RAMTOP > 65365 || _SYSVAR_RAMTOP < 49152)) {
+    if(memdump == true && (SYSVAR_RAMTOP > 65365 || SYSVAR_RAMTOP < 49152)) {
         printAtStr(0,0, "RAMTOP not between 49152 & 65365");
         exit(31);
     }
 
-    uint16_t ram = _SYSVAR_RAMTOP;
+    uint16_t ram = SYSVAR_RAMTOP;
     if(memdump && debug) {
         printf("_SYSVAR_RAMTOP: %u\n", ram);
 

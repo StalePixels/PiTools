@@ -18,7 +18,7 @@ CC=zcc
 CCFLAGS=+zxn -vn -O2 -clib=new
 CZFLAGS=-Cz="--main-fence --clean 0xC000"
 LDFLAGS=-m  -lm
-INCFLAGS=-Iinc
+INCFLAGS=-Iinc -I../lib/gitinit2gameshit/src
 BUILD_DIR = ../build
 
 INSTALL_DIR = /Volumes/devnext.xalior.com

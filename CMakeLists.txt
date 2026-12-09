@@ -5,11 +5,11 @@ project(pitools C)
 include_directories(
         /u/ZX/z88dk/include/_DEVELOPMENT/sccz80
         src/inc
+        lib/gitinit2gameshit/src
 )
 
 add_executable(piget
         src/piget.c
-        src/inc/zxn.h
         src/inc/help.h src/lib/help.c
         src/inc/piSupReset.h src/lib/piSupReset.c
         src/inc/piUartSwitch.h src/lib/piUartSwitch.c
@@ -27,7 +27,6 @@ add_executable(piget
 
 add_executable(piput
         src/piput.c
-        src/inc/zxn.h
         src/inc/help.h src/lib/help.c
         src/inc/piSupReset.h src/lib/piSupReset.c
         src/inc/piUartSwitch.h src/lib/piUartSwitch.c

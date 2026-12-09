@@ -9,7 +9,7 @@
 #include <stdlib.h>
 
 #include "uartGetChr.h"
-#include "zxn.h"
+#include "zxn/zxn.h"
 
 unsigned char           uartBufferChar;
 
