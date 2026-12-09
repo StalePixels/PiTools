@@ -28,11 +28,12 @@ void piSupReset(bool verbose) {
         if(verbose==true) printf("\nResetting SUPervisor... \n");
         uartSendChr(4);         // send a Control D - to kill, and retry
         if(!uartDrain()) {
+            if(reset==2) {      // two rounds and the Pi is still quiet
+                if(verbose) printf("\nERROR draining UART\n");
+                exit(1);
+            }
             goto get_again;
         }
-    } else if(reset==2) {
-        if(verbose) printf("\nERROR draining UART\n");
-        exit(1);
     }
 
     uartSendChr('\n');         // Send ENTER, wait for SUP prompt
